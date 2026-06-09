@@ -1,0 +1,14 @@
+[project]
+name = "comfyui-filename-loader"
+description = "ComfyUI utility nodes: load filenames from a directory, remove color-pop frames, and route images by boolean."
+version = "1.0.0"
+license = { file = "LICENSE" }
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/NODONGR/comfyui-LJY"
+
+[tool.comfy]
+PublisherId = ""
+DisplayName = "ComfyUI Filename Loader & Utility Nodes"
+Icon = ""
